@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AscendBioGraft — Tissue Graft & Wound Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>
+  :root{--blue:#0e5fb3;--blue-600:#0a4a8a;--ink:#122233;--bg:#f7fbff;}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);}
+  header{background:linear-gradient(180deg,#0f6bca 0%,#0e5fb3 100%);color:#fff;padding:56px 20px;text-align:center}
+  header h1{margin:0 0 8px;font-size:2rem}
+  header p{margin:0 auto;max-width:720px;opacity:.95}
+  nav{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:12px 16px;background:#fff;box-shadow:0 1px 6px rgba(10,74,138,.08)}
+  nav a{color:var(--blue-600);text-decoration:none;font-weight:600}
+  .wrap{max-width:1100px;margin:0 auto;padding:40px 20px}
+  .grid{display:grid;gap:20px}
+  @media(min-width:900px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+  .card{background:#fff;border:1px solid #e8eef5;border-radius:12px;padding:18px}
+  .cta{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;padding:12px 18px;border-radius:10px;font-weight:700}
+  .muted{color:#4a5b6c}
+  footer{padding:28px 20px;text-align:center;background:#fff;border-top:1px solid #e8eef5}
+  .badge{display:inline-block;background:#e8f1fb;color:var(--blue-600);border-radius:999px;padding:6px 10px;font-size:.8rem;font-weight:700}
+  form{max-width:520px;margin:0 auto}
+  label{display:block;margin:10px 0 6px}
+  input,textarea{width:100%;padding:12px;border:1px solid #d9e3ef;border-radius:10px}
+  button{background:var(--blue);color:#fff;border:0;padding:12px 18px;border-radius:10px;font-weight:700;cursor:pointer}
+  .row{display:grid;gap:12px}
+  @media(min-width:640px){.row-2{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#allograft">AlloGraft Products</a>
+  <a href="#wound">Other Wound Care</a>
+  <a href="#who">Who We Are</a>
+  <a href="#contact">Contact Us</a>
+</nav>
+
+<header>
+  <span class="badge">AscendBioGraft</span>
+  <h1>Tissue Graft & Wound-Care Distribution</h1>
+  <p>Serving hospitals, medical clinics, and wound-care professionals with trusted allograft solutions and wound-care products.</p>
+  <p style="margin-top:14px"><a class="cta" href="#contact">Request Product Info</a></p>
+</header>
+
+<main class="wrap">
+  <section id="allograft">
+    <h2>AlloGraft Products</h2>
+    <p class="muted">Initial lineup mirrors Life Biologics categories. Stock medical images and concise references included.</p>
+    <div class="grid grid-3">
+      <div class="card"><h3>Acellular Dermal Matrix</h3><p>Ready-to-use ADM for soft-tissue reinforcement. Sterile, terminally processed.</p></div>
+      <div class="card"><h3>Amniotic Membrane</h3><p>Dehydrated membrane for wound coverage; helps maintain moist environment.</p></div>
+      <div class="card"><h3>Bone Allografts</h3><p>Cortical/cancellous options for orthopedic and spine applications.</p></div>
+    </div>
+  </section>
+
+  <section id="wound">
+    <h2>Other Wound-Care Products</h2>
+    <div class="grid grid-3">
+      <div class="card"><h3>Antimicrobial Dressings</h3><p>Silver-impregnated dressings for bioburden management.</p></div>
+      <div class="card"><h3>Negative Pressure Kits</h3><p>Accessory kits compatible with common NPWT systems.</p></div>
+      <div class="card"><h3>Skin Substitutes</h3><p>Stock biologics for chronic and acute wound coverage.</p></div>
+    </div>
+  </section>
+
+  <section id="who">
+    <h2>Who We Are</h2>
+    <p><strong>History:</strong> AscendBioGraft was founded to streamline access to evidence-based grafts and wound-care solutions.</p>
+    <p><strong>Mission:</strong> Elevate clinical outcomes through reliable product access and responsive support.</p>
+    <p><strong>Vision:</strong> Be the most trusted distribution partner for care teams nationwide.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="#" method="post">
+      <div class="row row-2">
+        <div><label>Name</label><input type="text" required></div>
+        <div><label>Email</label><input type="email" required></div>
+      </div>
+      <label>Facility / Role</label><input type="text">
+      <label>Message</label><textarea rows="4"></textarea>
+      <label><input type="checkbox" required> I am human</label>
+      <button type="submit">Send Request</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  © AscendBioGraft. All rights reserved.
+</footer>
+
+<!-- Chatbot embed placeholder (swap with chosen provider’s script) -->
+<!-- Example: <script src="https://cdn.chatprovider.com/widget.js" data-color="#0e5fb3" data-title="AscendBioGraft Assistant"></script> -->
+
+</body>
+</html>
